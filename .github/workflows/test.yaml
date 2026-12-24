@@ -4,6 +4,10 @@ on:
   pull_request:
   schedule:
     - cron: "43 7 */14 * *" # every two weeks, time chosen by RNG
+
+env:
+  FORCE_COLOR: 1
+
 jobs:
   # Required tests
   required-tests:
